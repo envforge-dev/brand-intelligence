@@ -1,6 +1,6 @@
 # Brand Intelligence
 
-Portable AI naming and brand strategy, v0.3.0. No required API, runtime or model provider.
+Portable AI naming and brand strategy, v0.4.0. No required API, runtime or model provider.
 
 ## Use with any AI
 For ordinary chat assistants, download or copy [the self-contained universal prompt](universal/MASTER-PROMPT.md). No Git, terminal, plugins or skill installation required.
@@ -32,3 +32,6 @@ Evidence-aware scorecard, strict hard gates, multilingual normalization, practic
 
 ## v0.3: creative quality overhaul
 Mandatory [creative selection protocol](references/creative-selection.md), taste calibration, category-specific anti-patterns, shortlist-only presentation and recovery from rejected suggestions. Works with a typed idea or an uploaded business document when the assistant supports it. Quality gains are hypotheses pending blind evaluation.
+
+## v0.4 creative intelligence
+[Taste calibration](references/taste.md), [creative laboratory](references/creative-lab.md), [critic](references/critic.md), [branding package](references/brand-report.md). Optional local rejection history: `python3 scripts/session.py examples/session.json examples/candidates.json`. No automatic memory or remote data storage. [Experiment plan](benchmarks/experiment.md).

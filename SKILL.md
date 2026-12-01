@@ -2,7 +2,7 @@
 name: brand-intelligence
 description: Create, rename, audit and evaluate brand, business, company, product, app, service and community names; develop naming systems, positioning, taglines and brand stories; conduct preliminary availability research when tools exist. Use for creative naming and brand strategy, not code identifiers.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Brand Intelligence
@@ -35,3 +35,6 @@ Capture rejected reasons and user feedback; change the charter or territories ex
 
 ## 8. Quality control
 Before delivery use the decision checklist in references/quality.md. Keep creative merit separate from external evidence. Never infer clearance from score. If Python is available, the optional scripts/evaluate.py validates structured ratings and evidence metadata; it cannot authenticate sources. Use the same rubric manually otherwise.
+
+## v0.4 creative intelligence
+For naming, use taste.md, creative-lab.md and critic.md in references. Apply explicit preference tracking, at least three distinct exercises for serious naming, and separate name-only critique. Use brand-report.md only when a full branding package is requested. Optional scripts/session.py flags similarity to rejected names in a user-supplied local session; it does not learn automatically or persist data. Do not disclose private briefs. 

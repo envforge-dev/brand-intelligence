@@ -1,0 +1,2 @@
+# Quality experiment
+Compare ordinary prompt, v0.3 and v0.4 using fixed model, tool availability and budget. Use synthetic briefs across social experiences, business services, consumer goods and developer tools. Include a rejected-round follow-up. Blind at least two human reviewers to condition; show names alone first, then brief. Measure preference, naturalness, recall, category confusion, duplicate rate, evidence accuracy and cost. Report sample size, per-case judgments and failures; do not declare superiority without data. No experiments completed yet.

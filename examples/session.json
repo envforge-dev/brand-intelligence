@@ -1,0 +1,15 @@
+{
+  "feedback": [
+    {
+      "name": "Common Hour",
+      "decision": "dislike",
+      "reason": "Too descriptive"
+    }
+  ],
+  "preferences": {
+    "explicit": [
+      "natural spoken names"
+    ],
+    "inferred": []
+  }
+}

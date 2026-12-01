@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+- Taste calibration, creative exercises and separate critic protocol.
+- Optional full branding report and portable session feedback.
+- Offline rejected-name similarity utility and tests.
+- Updated standalone prompt and comparative experiment plan.
+
 ## 0.3.0
 - Mandatory taste-led creative selection and two revision passes.
 - Smaller shortlists, name-only review, spoken usage checks and no default numeric scores.
