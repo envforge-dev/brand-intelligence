@@ -1,0 +1,15 @@
+{
+  "idea": "A fictional service offering small neighborhood workshops for adults",
+  "style": "Distinctive compact real-language names",
+  "market": "India",
+  "rejected": [
+    "Common Hour"
+  ],
+  "category_words": [
+    "workshop",
+    "event"
+  ],
+  "constraints": [
+    "Not a dating product"
+  ]
+}

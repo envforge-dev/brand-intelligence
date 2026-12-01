@@ -1,6 +1,6 @@
 # Brand Intelligence
 
-Portable AI naming and brand strategy, v0.5.0. No required API, runtime or model provider.
+Portable AI naming and brand strategy, v0.6.0. No required API, runtime or model provider.
 
 ## Use with any AI
 For ordinary chat assistants, download or copy [the self-contained universal prompt](universal/MASTER-PROMPT.md). No Git, terminal, plugins or skill installation required.
@@ -38,3 +38,6 @@ Mandatory [creative selection protocol](references/creative-selection.md), taste
 
 ## v0.5 naming craft
 A shorter standalone prompt, phrase-brand workshop, explicit taste diagnostics and strict name-only review. [Naming craft](references/naming-craft.md) supersedes earlier creative workflow defaults. Optional pattern warning tool: `python3 scripts/name_audit.py examples/name-audit.json`. Warnings are heuristic, not a creativity or trademark verdict. See [regression cases](benchmarks/naming-craft-regressions.md).
+
+## v0.6 runnable naming engine
+[Engine guide](references/engine.md) and [Python implementation](scripts/naming_engine.py). Run `python3 -m scripts.naming_engine prepare examples/engine-brief.json` from the repository root. Host AI supplies language generation; engine manages separate batches, criticism and shortlist selection. Optional automatic provider adapter uses JSON stdin/stdout. No bundled model; no mandatory API. Real-model creative performance is not yet benchmarked.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0
+- Provider-neutral executable naming engine with two creative batches, duplicate filtering, rationale-hidden critique, strict review validation and diversity-aware selection.
+- Manual host AI integration and optional trusted model-command adapter.
+- Seven mock-provider unit tests and example brief. No real-model quality results yet.
+
 ## 0.5.0
 - Replaced accumulated prompt with a focused workflow and phrase-brand workshop.
 - Added brand-reference test, rejection gates, taste mismatch diagnostics and no forced winner.

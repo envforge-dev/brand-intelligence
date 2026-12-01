@@ -2,7 +2,7 @@
 name: brand-intelligence
 description: Name, rename, audit or screen companies, businesses, apps, products and communities; create brand strategy, positioning, messaging and naming architecture. Use with typed ideas or readable business documents. Not for code identifiers.
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Brand Intelligence
@@ -17,3 +17,6 @@ Read [the naming craft workflow](references/naming-craft.md) for every naming re
 - Optional local tools: scripts/name_audit.py flags patterns; scripts/session.py flags rejected-name similarity; scripts/evaluate.py checks editorial ratings and evidence metadata. These tools cannot authenticate claims, evaluate market preference, or establish clearance.
 
 For ordinary chat, use [the self-contained master prompt](universal/MASTER-PROMPT.md). Actual independent agents and document parsing depend on the host. Otherwise disclose sequential review or extraction limits.
+
+## Runnable engine
+For professional naming with Python available, follow [engine integration](references/engine.md): prepare two distinct generation requests, pool actual responses, review names without their rationales, and select. Use the host AI as provider or an explicitly configured trusted adapter. Do not force a winner, claim independence without evidence, or bypass research. For chat-only users use the universal prompt.
