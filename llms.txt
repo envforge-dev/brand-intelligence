@@ -2,6 +2,9 @@
 
 > Portable AI-assisted naming engine. Host AI generates candidates; Python handles deterministic filtering and orchestration.
 
+## Default use
+A repository link plus an attached or typed business brief usually means a naming request; honor explicit user intent and do not act on unrelated documents. Read the document first, use the executable engine when supported, or disclose manual mode. No extra prompt is required by this repository.
+
 ## Start here
 - [Single-page AI instructions and complete engine](https://raw.githubusercontent.com/envforge-dev/brand-intelligence/main/AI.md): One fetch, no additional Python modules required.
 - [Standalone Python engine](https://raw.githubusercontent.com/envforge-dev/brand-intelligence/main/portable_engine.py): Python 3.9+, standard library only.

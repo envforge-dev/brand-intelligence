@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.1
+- Link-plus-brief default usage in README, skill, single-page AI guide and resource index.
+- README includes manual fallback; explicit user intent and privacy take precedence.
+- No engine code changes. Host link and attachment access remain required.
+
 ## 0.8.0
 - Single-page AI.md with complete portable engine source and workflow.
 - Standalone Python engine, raw access links and llms.txt resource index.
