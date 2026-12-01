@@ -7,12 +7,12 @@ from difflib import SequenceMatcher
 
 # Original editorial concept map. Associations, not dictionary or etymology claims.
 BANK = {
-    'gathering': ('people friend social group community event together meetup dinner', 'table porch courtyard common assembly guest bench supper threshold'),
+    'gathering': ('people friend social group community event together meetup dinner host', 'table porch courtyard common assembly guest bench supper threshold'),
     'movement': ('travel trip walk explore journey outdoors city transport', 'route passage turn trail compass crossing lane waypoint detour'),
-    'time': ('weekend evening day schedule booking time plan appointment', 'interval window hour pause chapter interlude calendar opening'),
+    'time': ('weekend evening day schedule book booking time plan appointment', 'interval window hour pause chapter interlude calendar opening'),
     'trust': ('trust safety verified secure reliable privacy confidence', 'anchor seal witness ledger warrant foundation promise harbor'),
     'craft': ('build design create craft product software developer tool', 'workbench seam loom frame joint grain workshop pattern'),
-    'learning': ('learn education course school training knowledge study', 'margin chapter notebook practice lens question field apprenticeship'),
+    'learning': ('learn learning education course school training knowledge study', 'margin chapter notebook practice lens question field apprenticeship'),
     'trade': ('shop retail marketplace sell purchase payment business commerce', 'counter exchange basket stall shelf receipt till market'),
     'food': ('food restaurant cafe bakery meal coffee kitchen', 'hearth crumb harvest kettle pantry oven table bloom'),
     'care': ('care wellness health fitness support help wellbeing', 'rest balance rhythm shelter breath tending renewal'),
