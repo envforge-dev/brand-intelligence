@@ -1,6 +1,6 @@
 # Brand Intelligence
 
-Portable AI naming and brand strategy, v0.2.0. No required API, runtime or model provider.
+Portable AI naming and brand strategy, v0.3.0. No required API, runtime or model provider.
 
 ## Use with any AI
 For ordinary chat assistants, download or copy [the self-contained universal prompt](universal/MASTER-PROMPT.md). No Git, terminal, plugins or skill installation required.
@@ -29,3 +29,6 @@ This is an initial implementation, not a proven improvement over other projects.
 
 ## Improvements in v0.2
 Evidence-aware scorecard, strict hard gates, multilingual normalization, practical user testing and a standalone prompt. See [CHANGELOG.md](CHANGELOG.md).
+
+## v0.3: creative quality overhaul
+Mandatory [creative selection protocol](references/creative-selection.md), taste calibration, category-specific anti-patterns, shortlist-only presentation and recovery from rejected suggestions. Works with a typed idea or an uploaded business document when the assistant supports it. Quality gains are hypotheses pending blind evaluation.

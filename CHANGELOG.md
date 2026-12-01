@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+- Mandatory taste-led creative selection and two revision passes.
+- Smaller shortlists, name-only review, spoken usage checks and no default numeric scores.
+- Rejection recovery with negative examples and territory retirement.
+- Document intake and creative regression cases.
+
 ## 0.2.0
 - Standalone universal prompt with embedded references.
 - Deterministic editorial scorecard and strict evidence metadata validation.
