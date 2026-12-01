@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0
+- Replaced accumulated prompt with a focused workflow and phrase-brand workshop.
+- Added brand-reference test, rejection gates, taste mismatch diagnostics and no forced winner.
+- Added deterministic pattern warnings and seven unit tests.
+- Added synthetic regression cases. Creative superiority remains unproven.
+
 ## 0.4.0
 - Taste calibration, creative exercises and separate critic protocol.
 - Optional full branding report and portable session feedback.

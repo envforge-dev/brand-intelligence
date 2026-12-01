@@ -1,0 +1,37 @@
+# Naming craft: from idea to brand
+
+This is the primary creative workflow. Other references are optional elaboration. Quality, not candidate count, is the objective.
+
+## 1. Taste contract
+Extract the offer, actual customer behavior, market, language, constraints and future scope from the typed brief or accessible document. Cite document sections when possible; do not invent missing text. Distinguish explicit taste from hypotheses. A liked example may reveal a preference for directness, rhythm, word economy, category clarity, wit or contrast. Do not infer that liking an existing brand licenses imitation of its grammar, vocabulary or sound. When repeated rounds fail and reasons are unknown, offer a short diagnostic contrast (e.g. direct versus suggestive; plain language versus wordplay) and ask for one liked example and the reason, rather than force another list. If the user has already supplied enough taste evidence, proceed.
+
+## 2. Discover usable raw material
+Write concrete customer scenes, objects, actions, emotional shifts and category conventions. Pull language from the supplied brief, authentic category vocabulary, everyday speech and verified local sources; do not claim research you did not perform. Establish three different semantic mechanisms: a customer action or useful result, an unexpected but credible concept, and a distinctive verbal construction. Vary form within them: ordinary word, compact expression, semantically motivated compound, or natural coinage, as taste permits. Do not default to suffixes, phonetic gibberish, translations or metaphors. A good brand does not have to summarize the entire product.
+
+## 3. Phrase-name workshop
+Phrase preference means a name with meaningful language and a coherent verbal identity, not merely a sentence people recognize. Examine admired names structurally: some communicate a task and its object, some remove a conventional obstacle, some turn an expression into a recognizable product reference. Extract the principle, never clone the surface formula.
+- Start with what the customer actually does, gets, avoids or changes. Explore distinctive objects, verbs, contrasts and category-specific double meanings.
+- Compress and reshape language. Try leaving out an obvious word, shifting perspective, combining complementary concepts, or using a meaningful two-word noun phrase. Read the result as one brand, not a call to action.
+- Exclude generic greetings, invitations, questions, motivational slogans and long descriptive lines unless a specific, convincing brand mechanism outweighs the concern. Common phrase examples: Count Me In, See You There, Come Along. Do not just capitalize or concatenate words to disguise a slogan.
+- Avoid formula copying (BookMyX, NoX, GetMyX) unless the construction is independently justified and distinct. Do not require all phrases to use verbs, be three words, or include a category keyword.
+- Brand-reference test: say “I found it on ___”, “Have you tried ___?”, and “Search for ___ in the app store”. Does the name work as a product reference rather than part of the sentence? Would someone reliably type it after hearing it? Is it distinct enough to search? Use desk judgment, not fabricated human results.
+
+## 4. Workshop and revision
+Write a small pool in three or more genuinely different directions. Keep it private/local where tools permit; if ordinary chat, do not dump weak names unless asked for the workshop. Record real candidates and why they were rejected; never claim invisible counts. First pass removes common phrases, derivative forms and generic compounds. Second pass replaces the weakest entire direction using new material. Do not keep a candidate just because a backstory makes it sound interesting.
+
+## 5. Name-only criticism
+Review without taglines, logos, color, origin stories or scores first. If independent reviewers are available, send only names and a minimal category brief to them; otherwise label review sequential. Require all of these before recommendation:
+- fits the user's actual taste and business constraints;
+- can be referred to naturally in speech and reasonably spelled;
+- is recognizably a brand, not ad copy or a generic feature;
+- has a credible distinguishing mechanism, not only a familiar suffix or common phrase;
+- avoids material category confusion or misleading promises;
+- is materially different from previously rejected names and from other finalists.
+Keep an explicit objection for each survivor. Compare names pairwise. A failure on a required gate cannot be averaged away. Aesthetic judgment remains subjective. The offline pattern checker produces warnings only; no algorithm can certify creativity or legal availability.
+
+## 6. Evidence and output
+Before recommending, use available tools to check obvious relevant commercial use. Check trademark classes/jurisdictions, similar spellings, domains, social handles and language issues separately when requested or relevant. Record date, query, source and limitations; statuses NOT_CHECKED, INCONCLUSIVE, CONFLICT_FOUND, NO_MATCH_FOUND. Never equate no match with clearance. If research is unavailable, label names creative proposals only. Do not disclose private briefs to third parties.
+Return 2–5 genuinely different survivors, or fewer if warranted. A name, one sentence of rationale, a real drawback and research status suffice. No default scores or unsolicited brand story. If no candidate passes, say so and offer a focused taste diagnostic rather than another weak list.
+
+## 7. Recovery
+After a rejected round, retain the rejected set and its creative mechanisms, identify likely reasons as hypotheses, retire at least two failed territories, and change the form or underlying idea. Do not reuse rejected roots, slogans, slight spelling changes or translations. Use explicit feedback over inferred taste. After repeated rejection, resolve the taste mismatch before more generation; do not announce that the next round is guaranteed better. Cross-session records are user-provided or explicitly saved locally; no automatic memory is assumed.
