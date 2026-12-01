@@ -1,1 +1,23 @@
-# brand-intelligence
+# Brand Intelligence
+
+Portable AI naming and brand strategy, v0.1.0. No required API, runtime or model provider.
+
+## Use with any AI
+Open [SKILL.md](SKILL.md), copy its contents into your assistant or upload it with the relevant reference files. Ask: "Use Brand Intelligence to name my business. Here is my brief." For Agent Skills-compatible clients, install the repository as a skill named brand-intelligence using your client's documented installation method. Native compatibility is not yet tested.
+
+## Modes
+Quick naming, professional naming, rename/audit, portfolio naming architecture, preliminary verification, and brand messaging. Online research is optional; offline results are explicitly unverified.
+
+## Resources
+- [Creative methods](references/creative.md)
+- [Research protocol](references/research.md)
+- [Evaluation and decision](references/evaluation.md)
+- [Brand strategy and architecture](references/strategy.md)
+- [Templates](references/templates.md)
+- [Benchmark protocol](benchmarks/README.md)
+- [Source acknowledgement](NOTICE.md)
+
+Optional deterministic lint: python3 scripts/lint_names.py candidates.json
+Tests: python3 -m unittest discover -s tests
+
+This is an initial implementation, not a proven improvement over other projects. Trademark screening is preliminary, not legal advice. Never publish a confidential brief to a public repository.
