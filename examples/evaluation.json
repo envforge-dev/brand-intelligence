@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Illustrative candidate",
+    "ratings": {
+      "fit": 4,
+      "distinction": 3,
+      "recall": 3,
+      "usability": 4,
+      "emotion": 3,
+      "extensibility": 3,
+      "visual": 3
+    },
+    "evidence": [
+      {
+        "status": "NOT_CHECKED"
+      }
+    ]
+  }
+]

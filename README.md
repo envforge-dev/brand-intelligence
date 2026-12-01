@@ -1,8 +1,11 @@
 # Brand Intelligence
 
-Portable AI naming and brand strategy, v0.1.0. No required API, runtime or model provider.
+Portable AI naming and brand strategy, v0.2.0. No required API, runtime or model provider.
 
 ## Use with any AI
+For ordinary chat assistants, download or copy [the self-contained universal prompt](universal/MASTER-PROMPT.md). No Git, terminal, plugins or skill installation required.
+
+
 Open [SKILL.md](SKILL.md), copy its contents into your assistant or upload it with the relevant reference files. Ask: "Use Brand Intelligence to name my business. Here is my brief." For Agent Skills-compatible clients, install the repository as a skill named brand-intelligence using your client's documented installation method. Native compatibility is not yet tested.
 
 ## Modes
@@ -18,6 +21,11 @@ Quick naming, professional naming, rename/audit, portfolio naming architecture, 
 - [Source acknowledgement](NOTICE.md)
 
 Optional deterministic lint: python3 scripts/lint_names.py candidates.json
+Optional structured evaluation: python3 scripts/evaluate.py examples/evaluation.json
+
 Tests: python3 -m unittest discover -s tests
 
 This is an initial implementation, not a proven improvement over other projects. Trademark screening is preliminary, not legal advice. Never publish a confidential brief to a public repository.
+
+## Improvements in v0.2
+Evidence-aware scorecard, strict hard gates, multilingual normalization, practical user testing and a standalone prompt. See [CHANGELOG.md](CHANGELOG.md).

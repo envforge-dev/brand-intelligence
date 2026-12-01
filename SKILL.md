@@ -2,7 +2,7 @@
 name: brand-intelligence
 description: Create, rename, audit and evaluate brand, business, company, product, app, service and community names; develop naming systems, positioning, taglines and brand stories; conduct preliminary availability research when tools exist. Use for creative naming and brand strategy, not code identifiers.
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Brand Intelligence
@@ -29,3 +29,6 @@ Show name, pronunciation, concept, fit, weakness, score band, research status an
 
 ## 7. Iterate
 Capture rejected reasons and user feedback; change the charter or territories explicitly rather than recycling near-synonyms. For audit mode evaluate existing equity and switching cost before recommending change. For architecture mode establish hierarchy, naming grammar and approval rules. For messaging derive claims only from provided evidence. Never claim market-tested results without actual users.
+
+## 8. Quality control
+Before delivery use the decision checklist in references/quality.md. Keep creative merit separate from external evidence. Never infer clearance from score. If Python is available, the optional scripts/evaluate.py validates structured ratings and evidence metadata; it cannot authenticate sources. Use the same rubric manually otherwise.
