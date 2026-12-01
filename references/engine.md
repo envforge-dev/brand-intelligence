@@ -1,4 +1,4 @@
-# Runnable naming engine (v0.6)
+# Runnable naming engine (v0.7)
 
 Python 3.9+ standard library; no bundled language model or paid API requirement. The engine coordinates AI generation and criticism; Python filters exact duplicates and likely rejected-name variants and selects a diverse shortlist subject to critic gates. Pattern warnings are advisory; no legal clearance or human validation is performed. This is not a standalone language generator.
 
@@ -23,3 +23,8 @@ Use the universal prompt and follow the same stages manually. Never claim the Py
 
 ## Validation
 Run `python3 -m unittest discover -s tests`. Mock-provider tests establish orchestration only. Actual name quality and cross-model support require real-model evaluation and human judges. Similarity is spelling-based, not a phonetic or trademark search. Diversity depends on truthful territory labels. Reviewer scores are model judgments, not objective quality measurements.
+
+## Semantic discovery and adaptive generation
+Run `python3 -m scripts.creative_engine brief.json` for an English concept map and cross-field construction seeds. Optional `concepts` array supplies additional keywords; unmatched briefs return no fields. The original editorial vocabulary is small and does not claim dictionary definitions or etymologies. Seeds are raw material, not names. The English spelling-based syllable estimator is approximate and returns unsupported for other scripts/forms.
+
+Use `python3 -m scripts.naming_engine run brief.json --adaptive --target 3 --max-rounds 2 --model-command /path/to/trusted-adapter` to enable bounded regeneration. The engine sends critique and previously seen names into the next round, keeps distinct passing finalists, and stops when the target or budget is reached. Maximum three rounds, up to nine model calls. It may return no winner. No live provider or human quality validation has been performed. Keep brief and feedback private. For host-only chat, execute stages manually and do not claim code ran.

@@ -104,6 +104,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage', choices=('prepare', 'pool', 'review', 'select', 'run'))
     parser.add_argument('input')
+    parser.add_argument('--adaptive', action='store_true', help='Use bounded feedback-driven regeneration in run mode')
+    parser.add_argument('--target', type=int, default=3)
+    parser.add_argument('--max-rounds', type=int, default=2)
     parser.add_argument('--model-command', nargs=argparse.REMAINDER, help='Trusted local adapter executable and arguments; JSON stdin/stdout')
     args = parser.parse_args()
     with open(args.input, encoding='utf-8') as handle:
@@ -122,7 +125,11 @@ def main():
         def model(request):
             process = subprocess.run(args.model_command, input=json.dumps(request, ensure_ascii=False), text=True, capture_output=True, timeout=180, check=True)
             return json.loads(process.stdout)
-        result = run(data, model)
+        if args.adaptive:
+            from scripts.creative_engine import run_adaptive
+            result = run_adaptive(data, model, target=args.target, max_rounds=args.max_rounds)
+        else:
+            result = run(data, model)
     print(json.dumps(result, ensure_ascii=False, indent=2))
 
 

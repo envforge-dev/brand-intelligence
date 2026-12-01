@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0
+- Curated English semantic concept map and cross-field construction seeds.
+- Approximate English spelling-based sound profile.
+- Bounded adaptive generation with critique feedback, rejected-name history and distinct shortlist retention.
+- Seven additional tests; actual model quality remains unverified.
+
 ## 0.6.0
 - Provider-neutral executable naming engine with two creative batches, duplicate filtering, rationale-hidden critique, strict review validation and diversity-aware selection.
 - Manual host AI integration and optional trusted model-command adapter.
