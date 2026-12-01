@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+- Single-page AI.md with complete portable engine source and workflow.
+- Standalone Python engine, raw access links and llms.txt resource index.
+- Reproducible bundle generator and parity/freshness tests. No new language model.
+
 ## 0.7.0
 - Curated English semantic concept map and cross-field construction seeds.
 - Approximate English spelling-based sound profile.

@@ -1,6 +1,12 @@
 # Brand Intelligence
 
-Portable AI naming and brand strategy, v0.7.0. No required API, runtime or model provider.
+Portable AI naming and brand strategy, v0.8.0. No required API, runtime or model provider.
+
+## Start here — one link for AI assistants
+
+**[AI.md — complete instructions and executable engine](AI.md)** ([raw text](https://raw.githubusercontent.com/envforge-dev/brand-intelligence/main/AI.md)). One fetch contains the entire core engine. [Standalone Python](portable_engine.py) · [AI resource index](llms.txt) · [Download repository ZIP](https://github.com/envforge-dev/brand-intelligence/archive/refs/heads/main.zip).
+
+For assistants with Python, run `python3 portable_engine.py discover examples/engine-brief.json` or use the staged workflow in AI.md. If network access is unavailable, upload AI.md or the repository ZIP. Chat-only assistants can follow the manual fallback. No repository can guarantee access through a host's network restrictions.
 
 ## Use with any AI
 For ordinary chat assistants, download or copy [the self-contained universal prompt](universal/MASTER-PROMPT.md). No Git, terminal, plugins or skill installation required.
@@ -44,3 +50,6 @@ A shorter standalone prompt, phrase-brand workshop, explicit taste diagnostics a
 
 ## v0.7 semantic creative engine
 [Creative engine](scripts/creative_engine.py) adds curated English concept discovery, cross-field construction seeds, approximate syllable analysis and bounded feedback-driven regeneration. Preview raw material with `python3 -m scripts.creative_engine examples/engine-brief.json`. See [engine guide](references/engine.md) for adaptive model execution. These are heuristic tools, not a trained model or verified multilingual dictionary.
+
+## v0.8 portable distribution
+`python3 tools/build_portable.py` regenerates the standalone engine and AI.md from canonical sources. `python3 tools/build_portable.py --check` verifies byte-for-byte sync. Unit tests check generated-file freshness and behavior parity.

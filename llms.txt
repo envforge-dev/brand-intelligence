@@ -1,0 +1,11 @@
+# Brand Intelligence
+
+> Portable AI-assisted naming engine. Host AI generates candidates; Python handles deterministic filtering and orchestration.
+
+## Start here
+- [Single-page AI instructions and complete engine](https://raw.githubusercontent.com/envforge-dev/brand-intelligence/main/AI.md): One fetch, no additional Python modules required.
+- [Standalone Python engine](https://raw.githubusercontent.com/envforge-dev/brand-intelligence/main/portable_engine.py): Python 3.9+, standard library only.
+- [Chat-only prompt](https://raw.githubusercontent.com/envforge-dev/brand-intelligence/main/universal/MASTER-PROMPT.md): Use when code execution is unavailable.
+- [Repository ZIP](https://github.com/envforge-dev/brand-intelligence/archive/refs/heads/main.zip): Download and upload if the AI cannot browse.
+
+No bundled model or PDF parser. Do not claim execution, external verification or trademark clearance without evidence.

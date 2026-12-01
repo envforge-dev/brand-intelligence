@@ -2,7 +2,7 @@
 name: brand-intelligence
 description: Name, rename, audit or screen companies, businesses, apps, products and communities; create brand strategy, positioning, messaging and naming architecture. Use with typed ideas or readable business documents. Not for code identifiers.
 metadata:
-  version: "0.7.0"
+  version: "0.8.0"
 ---
 
 # Brand Intelligence
@@ -23,3 +23,6 @@ For professional naming with Python available, follow [engine integration](refer
 
 ## Creative discovery
 Before serious naming, optionally run `python3 -m scripts.creative_engine brief.json` to explore concept fields and construction seeds. Treat seeds as inspiration only; use the brief and taste to invent additional concepts. With a trusted adapter, use the adaptive engine option in the engine guide to regenerate after criticism. No forced winner. English sound estimates are not verified pronunciations.
+
+## Single-file access
+[AI.md](AI.md) contains complete instructions and executable engine source. [portable_engine.py](portable_engine.py) runs without repository imports. Use raw text if GitHub rendering fails, or upload the repository archive when the host cannot browse. Do not claim universal network access.
